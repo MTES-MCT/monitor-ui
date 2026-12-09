@@ -193,6 +193,8 @@ function NumberInputWithRef(
       ref={inputRef}
       $isLight={isLight}
       $size={size}
+      // Prevent Chrome from suggesting previously entered values (keyed by `id` since there is no `name`)
+      autoComplete="off"
       defaultValue={value}
       id={name}
       maxLength={size}
