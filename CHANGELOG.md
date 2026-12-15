@@ -1,3 +1,8 @@
+## 24.67.0 (2026-12-09)
+
+* feat(icons): add justice icon ([a709d9d](https://github.com/MTES-MCT/monitor-ui/commit/a709d9d))
+* ci(release): 24.66.0 ([0914e95](https://github.com/MTES-MCT/monitor-ui/commit/0914e95))
+
 ## 24.66.0 (2026-11-27)
 
 * feat(icons): add history icon ([36aca93](https://github.com/MTES-MCT/monitor-ui/commit/36aca93))
