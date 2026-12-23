@@ -16670,11 +16670,11 @@ __metadata:
   linkType: hard
 
 "systeminformation@npm:^5.31.1":
-  version: 5.31.6
-  resolution: "systeminformation@npm:5.31.6"
+  version: 5.33.40
+  resolution: "systeminformation@npm:5.33.40"
   bin:
     systeminformation: lib/cli.js
-  checksum: 10c0/fb0c9dae20e47277d26f3dd374f14c846567adba15a2bf9715e0a871f912424d31b75f6c27e0c8b819abc3fcd285ae8c1f6468acd8a161f18a1a39b632a01923
+  checksum: 10c0/1c6fb98a149e05cfaa3908bc607b6b9fd1169ea7995170ed05b592f3d0362df0ed57d9d9f28d5d78de1d7ae29b16a0f457f986e5d48ea156d8b731735f16fe91
   conditions: (os=darwin | os=linux | os=win32 | os=freebsd | os=openbsd | os=netbsd | os=sunos | os=android)
   languageName: node
   linkType: hard
